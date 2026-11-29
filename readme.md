@@ -99,6 +99,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 ## Favicons & app icons
 
 - [favicon.io](https://favicon.io) — Generates a favicon from text, an emoji, or an uploaded image. Fast and free for the common case.
+- [Formatide SVG to ICO](https://formatide.com/svg-to-ico#favicon-example) 🔒 — Bundle selected pixel sizes into one ICO from a static SVG, with sample artwork for checking which layers are embedded.
 - [RealFaviconGenerator](https://realfavicongenerator.net) — Produces the full set of icons and the markup for every platform, and checks how they render across browsers and devices. The thorough option.
 
 ## Color from images
