@@ -51,6 +51,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 
 - [Birme](https://www.birme.net) 🔒 — Bulk Resize Made Easy. Drop a folder, set one target size, drag each crop box, download a ZIP. All in the browser.
 - [iLoveIMG](https://www.iloveimg.com/resize-image) `$` — A full hosted suite for resize, crop and compress. Convenient, but your images go to their servers; free tier has limits.
+- [Image Crop Coverage Checker](https://queststudio.io/free-tools/image-crop-coverage-checker) — Mark a region to keep in frame and compare how much survives across four crop ratios. Free, with CSV export.
 - [imgkilo — crop image](https://imgkilo.com/crop-image) 🔒 — Drag a box to crop to any aspect ratio or freeform, with a matching [circle crop](https://imgkilo.com/circle-crop) that exports a transparent PNG for avatars.
 - [imgkilo — resize in pixels](https://imgkilo.com/resize-image-in-pixels) 🔒 — Set exact width and height (or fit within a maximum) with the aspect ratio locked, in the browser.
 
