@@ -87,6 +87,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 
 - [imgkilo — bulk compressor & converter](https://imgkilo.com/bulk-image-compressor) 🔒 — Drop a whole folder to compress, [convert](https://imgkilo.com/bulk-image-converter) or [resize](https://imgkilo.com/resize-multiple-images) every file at once and get a ZIP back, without uploading the batch.
 - [ImageMagick `mogrify`](https://imagemagick.org/script/mogrify.php) `OSS` — Batch-edits images in place from one command: resize, convert, strip, or apply an effect to a whole directory.
+- [LogoMatic — bulk logo & watermark](https://logomatic.app/bulk-logo/) 🔒 — Stamps one logo, with an optional text line, onto a whole batch of photos: drag it into place or pin it to a corner, set size, edge spacing and opacity, and every photo follows. Free, no account.
 - [XnConvert](https://www.xnview.com/en/xnconvert/) — Free desktop batch processor: queue hundreds of files, chain multiple actions, and save the recipe to reuse. Handy when the same transform runs every week.
 
 ## SVG & vector
