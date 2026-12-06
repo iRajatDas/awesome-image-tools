@@ -122,6 +122,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 - [EXIF](https://en.wikipedia.org/wiki/Exif) — What the metadata block in a photo actually contains, including the GPS fields worth stripping before you share.
 - [Image file type and format guide (MDN)](https://developer.mozilla.org/en-US/docs/Web/Media/Formats/Image_types) — A clear reference on JPG, PNG, WebP, AVIF, SVG and GIF, and when to use each.
 - [Learn Images (web.dev)](https://web.dev/learn/images/) — A full course on choosing formats, sizing, and serving images well on the web.
+- [PixShrinks — Repeat PNG export checks](https://pixshrinks.com/repeat-resize-identical-png) — A repeatable resize and export comparison that records byte counts, file hashes and decoded pixel hashes so readers can tell encoding changes from pixel changes.
 
 ## Contributing
 
