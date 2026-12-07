@@ -69,6 +69,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 - [Paint.NET](https://www.getpaint.net) — Free (closed source) Windows editor that sits between Paint and Photoshop. Layers and plugins without the GIMP learning curve.
 - [Photopea](https://www.photopea.com) 🔒 `$` — Full-featured image editor in a browser tab. Opens and saves PSD, supports layers and adjustment layers, and keeps your files local. Free with ads.
 - [Pixlr](https://pixlr.com) `$` — Browser editors (Pixlr X for quick edits, Pixlr E for advanced) with a familiar layout. Free tier is ad-supported.
+- [PROMLABAI](https://promlabai.com/) — Proprietary browser editor with free layers, lettering and Real-ESRGAN restoration; remote FLUX.2 requires a compatible GPU you supply.
 
 ## Metadata & EXIF
 
