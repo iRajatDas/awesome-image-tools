@@ -91,6 +91,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 
 ## SVG & vector
 
+- [CutReady](https://cutready.site/png-to-dxf) 🔒 `$` — Traces PNG artwork into free SVG and R12 DXF files locally; optional paid AI cleanup uploads the selected image.
 - [imgkilo — SVG to PNG](https://imgkilo.com/convert-svg-to-png-online) 🔒 — Rasterize a vector SVG to a PNG at any pixel size you choose, in the browser.
 - [SVGO](https://github.com/svg/svgo) `OSS` — The Node-based SVG optimizer. Strips editor cruft and shrinks files, scriptable and pluggable, the engine most other SVG optimizers wrap.
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) 🔒 `OSS` — Jake Archibald's GUI for SVGO. Toggle each optimization with a live preview and size readout. Entirely client-side.
