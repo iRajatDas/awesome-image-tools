@@ -82,6 +82,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 - [IDPhotoDIY](https://www.idphotodiy.com) — Free browser tool with a large library of country and visa sizes, and a printable sheet layout. Dated UI, but it works and asks for nothing.
 - [imgkilo — passport photo maker](https://imgkilo.com/passport-photo-maker) 🔒 — Remove or whiten the background, crop to a country or exam spec, and frame the head correctly, in the browser. Includes US [2×2](https://imgkilo.com/passport-photo-2x2) and many exam presets.
 - [Quick Image Kit — passport photo upload compressor](https://quickimagekit.com/compress-photo-for-passport-upload) 🔒 — Compress passport-style upload photos locally for forms with file-size limits.
+- [SnapShrink](https://snapshrink-tools.pages.dev/us-visa-photo-resizer) 🔒 — Free, ad-supported browser-only passport, visa and ID photo resizer that writes real 300/600 DPI print-resolution headers (JPEG JFIF APP0 / PNG pHYs) for US 2×2 in (600×600 px, ≤240 KB), UK/EU 35×45 mm, Korean, Indian, Canadian, Australian, Japanese and Chinese specs, with A4, 4×6 and 5×7 print sheets and cut guides; part of a 168-tool suite, no upload or sign-up.
 
 ## Batch processing
 
