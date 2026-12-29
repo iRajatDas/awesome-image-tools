@@ -31,6 +31,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 
 ## Compression
 
+- [AG Image Compressor](https://iamanmolgupta.com/tools/image-compressor/) 🔒 — Compresses JPG, PNG and WebP images to a target file size or chosen quality, with batch ZIP downloads; a small target may reduce image dimensions.
 - [Caesium](https://saerasoft.com/caesium) `OSS` — Desktop compressor for Windows with a clear quality slider and side-by-side preview. Good for compressing a folder of photos in one pass.
 - [Image Compressor](https://imagecompressor.com) 🔒 — Bulk JPG/PNG/WebP/GIF/SVG compression with a per-image quality slider, so you can push each one as far as it goes without visible artifacts.
 - [ImageOptim](https://imageoptim.com) `OSS` — Mac drag-and-drop that strips junk metadata and runs several optimizers losslessly. The standard for shrinking images before they ship to a website.
