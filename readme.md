@@ -40,6 +40,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 
 ## Format conversion
 
+- [Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/) 🔒 — Convert up to 10 HEIC or HEIF photos (30 MB each) to JPEG in the browser, adjust quality and download the results together as a ZIP.
 - [CloudConvert](https://cloudconvert.com) `$` — Converts between just about any image format and a lot of non-image ones too. Server-side, with an API and per-conversion pricing past the free quota.
 - [Convertio](https://convertio.co) `$` — Broad format support with a simple drop-and-go flow. Free tier caps file size and daily conversions. Uploads required.
 - [ImageMagick](https://imagemagick.org) `OSS` — The command-line workhorse. `convert in.heic out.jpg` and a thousand other things. If you script anything with images, you end up here.
