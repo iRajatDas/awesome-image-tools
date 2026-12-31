@@ -76,6 +76,7 @@ The list is intentionally small enough to maintain by hand. If a tool stops bein
 - [imgkilo — EXIF viewer & remover](https://imgkilo.com/view-exif-data) 🔒 — Read the camera, date and GPS a photo carries, then [strip it](https://imgkilo.com/remove-exif-data) to a clean copy before sharing. Both run locally, which is the point when the data is your location.
 - [Jeffrey's Image Metadata Viewer](http://exif.regex.info/) — A thorough online EXIF reader that surfaces fields most viewers skip, including a map for GPS tags. Uploads the file to read it, so use it on images you do not mind sharing.
 - [Scrambled Exif](https://f-droid.org/packages/com.jarsilio.android.scrambledeggsif/) `OSS` — Android app that strips metadata from photos straight in the system share sheet, before they go to a chat or post.
+- [StayLocalKit EXIF Remover](https://staylocalkit.com/tools/remove-exif) 🔒 — Inspects and strips EXIF, GPS, XMP, and IPTC metadata from JPEG, PNG, and WebP files at the byte level without re-encoding; proprietary web app, single-file workflow.
 
 ## Passport & ID photos
 
